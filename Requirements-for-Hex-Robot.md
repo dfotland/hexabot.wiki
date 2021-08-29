@@ -4,6 +4,7 @@
   * Can turn in place, and turn while moving
   * Moves at slow human pace. About 0.5 to 1 meter/sec
 * Can go up an down stairs or single steps
+* two front legs can pick something up and put it on the body for transport
 * Can reliably dock itself for recharging
 * At least 20 minutes battery life. Charges in half the discharge time.
 * Safe
