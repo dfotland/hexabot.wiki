@@ -12,5 +12,5 @@
   * senses holes, stairs and won't fall down them
   * stops quickly when runs into an obstacle
   * avoids most obstacles
-  * under ten pounds
+  * under ten pounds, about 4 to 4.5 Kg when carrying something. 2 to 3 Kg unloaded.
 
