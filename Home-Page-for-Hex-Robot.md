@@ -1,14 +1,14 @@
 # General requirements
 * Voice activated using Alexa
 * Agile and speedy.
-* * Can turn in place, and turn while moving
-* * Moves at slow human pace. About 0.5 to 1 meter/sec
+  * Can turn in place, and turn while moving
+  * Moves at slow human pace. About 0.5 to 1 meter/sec
 * Can go up an down stairs or single steps
 * Can reliably dock itself for recharging
 * At least 20 minutes battery life. Charges in half the discharge time.
 * Safe
-* * no Pinch points on legs
-* * senses holes, stairs and won't fall down them
-* * stops quickly when runs into an obstacle
-* * avoids most obstacles in path
+  * no Pinch points on legs
+  * senses holes, stairs and won't fall down them
+  * stops quickly when runs into an obstacle
+  * avoids most obstacles in path
 
