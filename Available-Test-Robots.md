@@ -9,5 +9,7 @@
   * mechanics only, high quality, aluminum
   * 3 DOF
 * Vincross Hexa Hexapod. Expensive, all-in-one. 16" diameter
-  * 4 DOF per leg, rotating turret
+  * 3 DOF per leg, rotating turret
+  * 1.8 Kg, 40 cm diameter (leg to floor contact)
+  * battery life about 4 hours
   * agile
