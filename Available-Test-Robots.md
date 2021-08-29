@@ -1,4 +1,7 @@
 # Makers
 * Freenove
   * https://www.amazon.com/Freenove-Big-Hexapod-Robot-Kit-Raspberry-Pi-Balancing-Recognition-Ultrasonic/dp/B08M5DXS2P
+  * 8800 mA-hr @ 3.7V battery
+  * Raspberry pi, quad core 1.5 GHz, with many I/O
+  * 3 DOF per leg, 2 DOF for sensors
 * RobotShop
