@@ -4,4 +4,10 @@
   * 8800 mA-hr @ 3.7V battery
   * Raspberry pi, quad core 1.5 GHz, with many I/O
   * 3 DOF per leg, 2 DOF for sensors
-* RobotShop
+* RobotShop: seller of many
+* Lyxymotion Phoenix
+  * mechanics only, high quality, aluminum
+  * 3 DOF
+* Vincross Hexa Hexapod. Expensive, all-in-one. 16" diameter
+  * 4 DOF
+  * agile
