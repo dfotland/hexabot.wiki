@@ -1,5 +1,5 @@
 # Power system
-* dock and charger
+* dock and charger (wireless)
 * Battery
 * DC power supply
 # Processing
