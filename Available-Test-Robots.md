@@ -9,5 +9,5 @@
   * mechanics only, high quality, aluminum
   * 3 DOF
 * Vincross Hexa Hexapod. Expensive, all-in-one. 16" diameter
-  * 4 DOF
+  * 4 DOF per leg, rotating turret
   * agile
