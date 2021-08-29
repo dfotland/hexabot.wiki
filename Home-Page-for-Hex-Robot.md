@@ -10,5 +10,6 @@
   * no Pinch points on legs
   * senses holes, stairs and won't fall down them
   * stops quickly when runs into an obstacle
-  * avoids most obstacles in path
+  * avoids most obstacles
+  * under ten pounds
 
