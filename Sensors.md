@@ -1,2 +1,4 @@
 * cameras
 * touch
+* accelerometer
+
