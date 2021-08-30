@@ -17,3 +17,6 @@
 * dfrobot
   * https://www.dfrobot.com/product-515.html
   * 3dof per leg, torque and force sensing, agile
+* spiderpi
+  * with camera and raspberry pi
+  * https://www.robotshop.com/en/hiwonder-spiderpi-ai-intelligent-visual-hexapod-robot-powered-by-raspberry-pi-4b-4gb.html
