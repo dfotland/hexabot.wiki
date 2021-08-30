@@ -11,5 +11,6 @@
   * Range of motion
   * MG996R Servo Motor
   * CDS5516 Robot servo. more accurate, faster. https://www.robotshop.com/media/files/PDF/datasheet-cds5516.pdf 
+  * Hitec HS-645
 * center of gravity
 
