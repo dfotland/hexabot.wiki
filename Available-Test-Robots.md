@@ -7,6 +7,7 @@
 * RobotShop: seller of many
 * Lyxymotion Phoenix
   * mechanics only, high quality, aluminum
+  * http://www.lynxmotion.com/c-117-phoenix.aspx
   * 3 DOF
 * Vincross Hexa Hexapod. Expensive, all-in-one. 16" diameter
   * 3 DOF per leg, rotating turret
