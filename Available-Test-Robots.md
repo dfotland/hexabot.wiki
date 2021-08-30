@@ -13,3 +13,6 @@
   * 1.8 Kg, 40 cm diameter (leg to floor contact)
   * battery life about 4 hours
   * agile
+* dfrobot
+  * https://www.dfrobot.com/product-515.html
+  * 3dof per leg, torque and force sensing, agile
